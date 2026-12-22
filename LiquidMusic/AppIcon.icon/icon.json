@@ -1,0 +1,77 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "display-p3:0.17000,0.17000,0.18000,1.00000",
+      "display-p3:0.05000,0.05000,0.06000,1.00000"
+    ]
+  },
+  "groups": [
+    {
+      "name": "Front",
+      "layers": [
+        {
+          "image-name": "bar2.svg",
+          "name": "Bar 2",
+          "glass": true,
+          "opacity": 0.92
+        },
+        {
+          "image-name": "bar4.svg",
+          "name": "Bar 4",
+          "glass": true,
+          "opacity": 0.92
+        }
+      ],
+      "lighting": "individual",
+      "specular": true,
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.35
+      },
+      "blur-material": null
+    },
+    {
+      "name": "Back",
+      "layers": [
+        {
+          "image-name": "bar1.svg",
+          "name": "Bar 1",
+          "glass": true,
+          "opacity": 1
+        },
+        {
+          "image-name": "bar3.svg",
+          "name": "Bar 3",
+          "glass": true,
+          "opacity": 1
+        },
+        {
+          "image-name": "bar5.svg",
+          "name": "Bar 5",
+          "glass": true,
+          "opacity": 1
+        }
+      ],
+      "lighting": "individual",
+      "specular": true,
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.12
+      },
+      "blur-material": null
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}

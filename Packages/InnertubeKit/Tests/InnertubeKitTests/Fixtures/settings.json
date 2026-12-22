@@ -1,0 +1,926 @@
+{
+ "items": [
+  {
+   "settingCategoryCollectionRenderer": {
+    "title": {
+     "runs": [
+      {
+       "text": "General"
+      }
+     ]
+    },
+    "items": [
+     {
+      "settingBooleanRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "Restricted Mode"
+         }
+        ]
+       },
+       "summary": {
+        "runs": [
+         {
+          "text": "Restricted Mode can help hide videos and songs with potentially mature content. No filter is 100% accurate, but it should help you avoid most of this type of content."
+         }
+        ]
+       },
+       "enableServiceEndpoint": {
+        "setClientSettingEndpoint": {
+         "settingDatas": [
+          {
+           "clientSettingEnum": {
+            "item": "SAFETY_MODE"
+           },
+           "boolValue": true
+          }
+         ]
+        }
+       },
+       "disableServiceEndpoint": {
+        "setClientSettingEndpoint": {
+         "settingDatas": [
+          {
+           "clientSettingEnum": {
+            "item": "SAFETY_MODE"
+           },
+           "boolValue": false
+          }
+         ]
+        }
+       },
+       "itemId": "SAFETY_MODE"
+      }
+     }
+    ],
+    "categoryId": "SETTING_CAT_RESTRICTED_MODE",
+    "focused": false
+   }
+  },
+  {
+   "settingCategoryCollectionRenderer": {
+    "title": {
+     "runs": [
+      {
+       "text": "Privacy & data"
+      }
+     ]
+    },
+    "items": [
+     {
+      "settingActionRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "Clear watch history"
+         }
+        ]
+       },
+       "serviceEndpoint": {
+        "feedbackEndpoint": {
+         "feedbackToken": "token"
+        }
+       },
+       "summary": {
+        "runs": [
+         {
+          "text": "Clear videos watched while signed out on this device. This will also clear your stories watch history."
+         }
+        ]
+       },
+       "confirmDialog": {
+        "confirmDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Clear watch history?"
+           }
+          ]
+         },
+         "confirmEndpoint": {
+          "feedbackEndpoint": {
+           "feedbackToken": "token"
+          }
+         },
+         "dialogMessages": [
+          {
+           "runs": [
+            {
+             "text": "Your YouTube watch history will be cleared from this device, and your video recommendations will be reset."
+            }
+           ]
+          }
+         ],
+         "confirmButton": {
+          "buttonRenderer": {
+           "style": "STYLE_BLUE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Clear watch history"
+             }
+            ]
+           },
+           "serviceEndpoint": {
+            "feedbackEndpoint": {
+             "feedbackToken": "token"
+            }
+           }
+          }
+         },
+         "cancelButton": {
+          "buttonRenderer": {
+           "style": "STYLE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Cancel"
+             }
+            ]
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "settingBooleanRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "Pause watch history"
+         }
+        ]
+       },
+       "enabled": false,
+       "enableServiceEndpoint": {
+        "feedbackEndpoint": {
+         "feedbackToken": "token"
+        }
+       },
+       "disableServiceEndpoint": {
+        "feedbackEndpoint": {
+         "feedbackToken": "token"
+        }
+       },
+       "confirmDisableDialog": {
+        "confirmDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Turn on watch history?"
+           }
+          ]
+         },
+         "confirmEndpoint": {
+          "feedbackEndpoint": {
+           "feedbackToken": "token"
+          }
+         },
+         "dialogMessages": [
+          {
+           "runs": [
+            {
+             "text": "Your YouTube watch history improves your YouTube recommendations. "
+            },
+            {
+             "text": "Learn more",
+             "navigationEndpoint": {
+              "urlEndpoint": {
+               "url": "https://support.google.com/youtube/answer/95725?hl=en",
+               "target": "TARGET_NEW_WINDOW"
+              }
+             }
+            },
+            {
+             "text": "."
+            }
+           ]
+          }
+         ],
+         "confirmButton": {
+          "buttonRenderer": {
+           "style": "STYLE_BLUE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Turn on"
+             }
+            ]
+           },
+           "serviceEndpoint": {
+            "feedbackEndpoint": {
+             "feedbackToken": "token"
+            }
+           }
+          }
+         },
+         "cancelButton": {
+          "buttonRenderer": {
+           "style": "STYLE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Cancel"
+             }
+            ]
+           }
+          }
+         }
+        }
+       },
+       "confirmEnableDialog": {
+        "confirmDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Pause watch history?"
+           }
+          ]
+         },
+         "confirmEndpoint": {
+          "feedbackEndpoint": {
+           "feedbackToken": "token"
+          }
+         },
+         "dialogMessages": [
+          {
+           "runs": [
+            {
+             "text": "Pausing YouTube watch history on this device means you may see fewer recommendations for new videos on YouTube.\n\nRemember, pausing this setting doesn\u2019t delete any previous activity, but you can delete your YouTube watch history data anytime. When you pause and clear your watch history, YouTube features that rely on history to personalize your experience are disabled."
+            }
+           ]
+          }
+         ],
+         "confirmButton": {
+          "buttonRenderer": {
+           "style": "STYLE_BLUE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Pause"
+             }
+            ]
+           },
+           "serviceEndpoint": {
+            "feedbackEndpoint": {
+             "feedbackToken": "token"
+            }
+           }
+          }
+         },
+         "cancelButton": {
+          "buttonRenderer": {
+           "style": "STYLE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Cancel"
+             }
+            ]
+           }
+          }
+         }
+        }
+       },
+       "itemId": "PRIVACY_PAUSE_WATCH_HISTORY"
+      }
+     },
+     {
+      "settingActionRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "Clear search history"
+         }
+        ]
+       },
+       "serviceEndpoint": {
+        "feedbackEndpoint": {
+         "feedbackToken": "token"
+        }
+       },
+       "summary": {
+        "runs": [
+         {
+          "text": "Clear searches made while signed out on this device"
+         }
+        ]
+       },
+       "confirmDialog": {
+        "confirmDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Clear search history?"
+           }
+          ]
+         },
+         "confirmEndpoint": {
+          "feedbackEndpoint": {
+           "feedbackToken": "token"
+          }
+         },
+         "dialogMessages": [
+          {
+           "runs": [
+            {
+             "text": "Your YouTube search history will be cleared from this device."
+            }
+           ]
+          }
+         ],
+         "confirmButton": {
+          "buttonRenderer": {
+           "style": "STYLE_BLUE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Clear search history"
+             }
+            ]
+           },
+           "serviceEndpoint": {
+            "feedbackEndpoint": {
+             "feedbackToken": "token"
+            }
+           }
+          }
+         },
+         "cancelButton": {
+          "buttonRenderer": {
+           "style": "STYLE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Cancel"
+             }
+            ]
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "settingBooleanRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "Pause search history"
+         }
+        ]
+       },
+       "enabled": false,
+       "enableServiceEndpoint": {
+        "feedbackEndpoint": {
+         "feedbackToken": "token"
+        }
+       },
+       "disableServiceEndpoint": {
+        "feedbackEndpoint": {
+         "feedbackToken": "token"
+        }
+       },
+       "confirmDisableDialog": {
+        "confirmDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Turn on search history?"
+           }
+          ]
+         },
+         "confirmEndpoint": {
+          "feedbackEndpoint": {
+           "feedbackToken": "token"
+          }
+         },
+         "dialogMessages": [
+          {
+           "runs": [
+            {
+             "text": "Your YouTube search history stores your searches on YouTube to help make future searches faster and improve YouTube recommendations."
+            }
+           ]
+          }
+         ],
+         "confirmButton": {
+          "buttonRenderer": {
+           "style": "STYLE_BLUE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Turn on"
+             }
+            ]
+           },
+           "serviceEndpoint": {
+            "feedbackEndpoint": {
+             "feedbackToken": "token"
+            }
+           }
+          }
+         },
+         "cancelButton": {
+          "buttonRenderer": {
+           "style": "STYLE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Cancel"
+             }
+            ]
+           }
+          }
+         }
+        }
+       },
+       "confirmEnableDialog": {
+        "confirmDialogRenderer": {
+         "title": {
+          "runs": [
+           {
+            "text": "Pause search history?"
+           }
+          ]
+         },
+         "confirmEndpoint": {
+          "feedbackEndpoint": {
+           "feedbackToken": "token"
+          }
+         },
+         "dialogMessages": [
+          {
+           "runs": [
+            {
+             "text": "Pausing your YouTube search history means that future searches will not be used to provide improved recommendations.\n\nRemember, pausing this setting doesn't delete any previous activity, but you can delete your YouTube search history data anytime."
+            }
+           ]
+          }
+         ],
+         "confirmButton": {
+          "buttonRenderer": {
+           "style": "STYLE_BLUE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Pause"
+             }
+            ]
+           },
+           "serviceEndpoint": {
+            "feedbackEndpoint": {
+             "feedbackToken": "token"
+            }
+           }
+          }
+         },
+         "cancelButton": {
+          "buttonRenderer": {
+           "style": "STYLE_TEXT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Cancel"
+             }
+            ]
+           }
+          }
+         }
+        }
+       },
+       "itemId": "PRIVACY_PAUSE_SEARCH_HISTORY"
+      }
+     }
+    ],
+    "categoryId": "SETTING_CAT_MUSIC_PRIVACY",
+    "focused": false
+   }
+  },
+  {
+   "settingCategoryCollectionRenderer": {
+    "title": {
+     "runs": [
+      {
+       "text": "Language & location"
+      }
+     ]
+    },
+    "items": [
+     {
+      "settingSingleOptionMenuRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "Location"
+         }
+        ]
+       },
+       "items": [
+        {
+         "settingMenuItemRenderer": {
+          "name": "Algeria",
+          "value": "DZ",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_REGION"
+              },
+              "stringValue": "DZ"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Argentina",
+          "value": "AR",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_REGION"
+              },
+              "stringValue": "AR"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Armenia",
+          "value": "AM",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_REGION"
+              },
+              "stringValue": "AM"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Australia",
+          "value": "AU",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_REGION"
+              },
+              "stringValue": "AU"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Austria",
+          "value": "AT",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_REGION"
+              },
+              "stringValue": "AT"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Azerbaijan",
+          "value": "AZ",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_REGION"
+              },
+              "stringValue": "AZ"
+             }
+            ]
+           }
+          }
+         }
+        }
+       ],
+       "itemId": "I18N_REGION"
+      }
+     },
+     {
+      "settingSingleOptionMenuRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "Language"
+         }
+        ]
+       },
+       "items": [
+        {
+         "settingMenuItemRenderer": {
+          "name": "Afrikaans",
+          "value": "af",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_LANGUAGE"
+              },
+              "stringValue": "af"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Az\u0259rbaycan",
+          "value": "az",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_LANGUAGE"
+              },
+              "stringValue": "az"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Bahasa Indonesia",
+          "value": "id",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_LANGUAGE"
+              },
+              "stringValue": "id"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Bahasa Malaysia",
+          "value": "ms",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_LANGUAGE"
+              },
+              "stringValue": "ms"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Bosanski",
+          "value": "bs",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_LANGUAGE"
+              },
+              "stringValue": "bs"
+             }
+            ]
+           }
+          }
+         }
+        },
+        {
+         "settingMenuItemRenderer": {
+          "name": "Catal\u00e0",
+          "value": "ca",
+          "updateServiceEndpoint": {
+           "setClientSettingEndpoint": {
+            "settingDatas": [
+             {
+              "clientSettingEnum": {
+               "item": "I18N_LANGUAGE"
+              },
+              "stringValue": "ca"
+             }
+            ]
+           }
+          }
+         }
+        }
+       ],
+       "confirmChangeDialog": {
+        "confirmDialogRenderer": {
+         "confirmLabel": {
+          "runs": [
+           {
+            "text": "Confirm change"
+           }
+          ]
+         },
+         "cancelLabel": {
+          "runs": [
+           {
+            "text": "Cancel"
+           }
+          ]
+         },
+         "dialogMessages": [
+          {
+           "runs": [
+            {
+             "text": "YouTube will restart to update your preferences."
+            }
+           ]
+          }
+         ],
+         "confirmButton": {
+          "buttonRenderer": {
+           "style": "STYLE_DEFAULT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Confirm change"
+             }
+            ]
+           },
+           "accessibilityData": {
+            "accessibilityData": {
+             "label": "Confirm change"
+            }
+           },
+           "command": {
+            "setClientSettingEndpoint": {
+             "settingDatas": [
+              {
+               "clientSettingEnum": {
+                "item": "I18N_LANGUAGE"
+               }
+              }
+             ]
+            }
+           }
+          }
+         },
+         "cancelButton": {
+          "buttonRenderer": {
+           "style": "STYLE_DEFAULT",
+           "isDisabled": false,
+           "text": {
+            "runs": [
+             {
+              "text": "Cancel"
+             }
+            ]
+           },
+           "accessibilityData": {
+            "accessibilityData": {
+             "label": "Cancel"
+            }
+           }
+          }
+         },
+         "thumbnail": {
+          "thumbnails": [
+           {
+            "url": "https://www.gstatic.com/ytlr/img/language.png"
+           }
+          ]
+         }
+        }
+       },
+       "itemId": "I18N_LANGUAGE"
+      }
+     }
+    ],
+    "categoryId": "SETTING_CAT_I18N",
+    "focused": false
+   }
+  },
+  {
+   "settingCategoryCollectionRenderer": {
+    "title": {
+     "runs": [
+      {
+       "text": "About"
+      }
+     ]
+    },
+    "items": [
+     {
+      "settingReadOnlyItemRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "YouTube Terms of Service"
+         }
+        ]
+       },
+       "summary": {
+        "runs": [
+         {
+          "text": "Read YouTube's Terms of Service"
+         }
+        ]
+       },
+       "navigationEndpoint": {
+        "urlEndpoint": {
+         "url": "https://www.youtube.com/t/terms?chromeless=1"
+        }
+       }
+      }
+     },
+     {
+      "settingReadOnlyItemRenderer": {
+       "title": {
+        "runs": [
+         {
+          "text": "Google Privacy Policy"
+         }
+        ]
+       },
+       "summary": {
+        "runs": [
+         {
+          "text": "Read Privacy Policy"
+         }
+        ]
+       },
+       "navigationEndpoint": {
+        "urlEndpoint": {
+         "url": "https://policies.google.com/privacy?hl=en"
+        }
+       }
+      }
+     }
+    ],
+    "categoryId": "SETTING_CAT_ABOUT",
+    "focused": false
+   }
+  }
+ ],
+ "title": {
+  "runs": [
+   {
+    "text": "Settings"
+   }
+  ]
+ },
+ "titleRenderer": {}
+}

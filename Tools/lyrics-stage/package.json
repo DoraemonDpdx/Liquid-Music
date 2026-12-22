@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild stage.js --bundle --format=iife --target=safari26 --loader:.css=text --charset=utf8 --banner:js='// Generated from Tools/lyrics-stage. Contains @braccato/core and @braccato/rics, both MIT. See LiquidMusic/Licenses.txt.' --outfile=../../LiquidMusic/Lyrics/LyricsStage.js"
+  },
+  "dependencies": { "@braccato/core": "1.22.0", "@braccato/rics": "0.1.3" },
+  "devDependencies": { "esbuild": "0.25.12" }
+}
